@@ -1,0 +1,6 @@
+{
+  "name": "SOBAMA",
+  "description": "Portail officiel de la Société des Chemins de Fer du Gabon (SOBAMA) - Le rail au service du développement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
